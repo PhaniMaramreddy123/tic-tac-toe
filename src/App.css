@@ -1,38 +1,97 @@
-.App {
+/* App.css */
+
+/* General layout */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+  color: #333;
+  margin-top: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Game layout */
+.game {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.game-board {
+  margin-right: 20px;
+}
+
+.game-info {
+  text-align: left;
+}
+
+.status {
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #444;
+}
+
+/* Tic Tac Toe grid */
+.board-row {
+  display: flex;
+}
+
+.square {
+  background: white;
+  border: 2px solid #999;
+  font-size: 36px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100px;
+  height: 100px;
+  margin: -1px 0 0 -1px;
+  display: flex;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  transition: background 0.3s ease;
+}
+
+.square:hover {
+  background: #e8e8e8;
+}
+
+button {
+  background-color: #007bff;
   color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  background-color: #0056b3;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* User fetcher box */
+.user-fetcher {
+  background-color: white;
+  padding: 20px;
+  margin: 40px auto;
+  border-radius: 8px;
+  width: 320px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.user-fetcher input {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.user-fetcher p {
+  margin: 6px 0;
 }
